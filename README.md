@@ -122,9 +122,9 @@ Images/
 
 ### Connect with Me
 
-- GitHub: https://github.com/YourUsername
-- LinkedIn: https://linkedin.com/in/YourProfile
-- Email: your.email@example.com
+- GitHub: https://github.com/aseemkassar
+- LinkedIn: https://www.linkedin.com/in/aseem-kassar-023893348/
+- Email: aseemmwn2006@gmail.com
 
 ---
 
